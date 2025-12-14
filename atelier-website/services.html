@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Atelier de la Scène</title>
+    <style>
+        :root { --color-black: #000000; --color-white: #ffffff; --color-gold: #d4af37; --color-light-gray: #f5f5f5; --color-dark-gray: #333333; }
+        * { margin: 0; padding: 0; box-sizing: border-box; } body { font-family: 'Helvetica Neue', Arial, sans-serif; color: #333; line-height: 1.6; }
+        .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .main-header { position: fixed; top: 0; width: 100%; background: white; z-index: 1000; border-bottom: 1px solid #eee; padding: 15px 0; }
+        .main-header .container { display: flex; justify-content: space-between; align-items: center; } .logo img { height: 40px; }
+        .main-nav ul { display: flex; list-style: none; } .main-nav li { margin-left: 2.5rem; }
+        .main-nav a { color: #333; text-decoration: none; font-size: 0.9rem; letter-spacing: 1px; text-transform: uppercase; padding-bottom: 5px; }
+        .main-nav a:hover { color: #000; } .main-nav a.active { color: #000; border-bottom: 1px solid #d4af37; }
+        .page-hero { background-color: #000; color: white; text-align: center; padding: 150px 0 80px; margin-top: 70px; }
+        .page-hero h1 { font-size: 3rem; font-weight: 300; margin-bottom: 1rem; }
+        .page-hero p { max-width: 700px; margin: 0 auto; color: #ccc; }
+        .content-section { padding: 100px 0; }
+        .section-title { text-align: center; font-size: 2.5rem; margin-bottom: 3rem; font-weight: 300; }
+        .service-detail { display: flex; align-items: flex-start; gap: 50px; margin-bottom: 80px; }
+        .service-detail:nth-child(even) { flex-direction: row-reverse; }
+        .service-icon { font-size: 4rem; color: var(--color-gold); flex-shrink: 0; }
+        .service-content { flex: 1; }
+        .service-content h3 { font-size: 1.8rem; margin-bottom: 1rem; color: #000; }
+        .service-content ul { list-style-position: inside; margin-top: 1rem; color: #555; }
+        .service-content li { margin-bottom: 0.5rem; }
+        .main-footer { background: #000; color: #999; padding: 60px 0 30px; text-align: center; margin-top: 100px; }
+    </style>
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.jpg" alt="Atelier de la Scène">
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="case-studies.html">Case Studies</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>Our Services</h1>
+            <p>End-to-end solutions from strategic conception to breathtaking execution. We specialize in crafting definitive cultural moments for luxury fashion houses.</p>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="container">
+            <h2 class="section-title">Three Core Pillars</h2>
+
+            <div class="service-detail" id="concept">
+                <div class="service-icon">✨</div>
+                <div class="service-content">
+                    <h3>1. Concept & Creative Strategy</h3>
+                    <p>The origin of every great experience. We immerse ourselves in your brand universe to extract a compelling core narrative.</p>
+                    <ul>
+                        <li><strong>Brand Deep Dive:</strong> Research into brand archives, seasonal collection inspiration, and target audience.</li>
+                        <li><strong>Narrative Theme Development:</strong> Creation of unique, extensible creative concepts and visual frameworks.</li>
+                        <li><strong>Experience Blueprint:</strong> Planning the emotional journey and key touchpoints for guests from reception to recollection.</li>
+                        <li><strong>Creative Proposal Presentation:</strong> Delivery of a complete proposal including mood boards and inspiration references.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="service-detail" id="design">
+                <div class="service-icon">🎨</div>
+                <div class="service-content">
+                    <h3>2. Experience Design & Production Mastery</h3>
+                    <p>Translating strategy into tangible reality. We master every detail from space to sensation.</p>
+                    <ul>
+                        <li><strong>Spatial & Scenic Design:</strong> Venue sourcing, floor planning, atmospheric set design, and large-scale art installations.</li>
+                        <li><strong>Sensory Orchestration:</strong> Customized lighting, sound effects, music, scent, and interactive content.</li>
+                        <li><strong>Technical Production Management:</strong> Stage engineering, AVL technology, special effects, and digital content integration.</li>
+                        <li><strong>End-to-End Supply Chain Management:</strong> Global vendor coordination, fabrication, logistics, and on-site construction.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="service-detail" id="impact">
+                <div class="service-icon">📢</div>
+                <div class="service-content">
+                    <h3>3. Guest Curation & Integrated Amplification</h3>
+                    <p>Maximizing event impact, from the elite on-site circle to the digital public sphere.</p>
+                    <ul>
+                        <li><strong>Elite Guest Curation:</strong> Global VIP, media, and KOL invitations with full-process concierge experience.</li>
+                        <li><strong>Content & Communication Strategy:</strong> Planning pre-show buzz, backstage access, post-show in-depth coverage, etc.</li>
+                        <li><strong>Digital Influence Expansion:</strong> Social media livestreaming, hashtag campaigns, and digital asset production.</li>
+                        <li><strong>Performance Evaluation & Reporting:</strong> Provision of media share of voice, engagement, and impact analysis reports.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>© 2024 Atelier de la Scène. This website is for educational demonstration purposes.</p>
+        </div>
+    </footer>
+</body>
+</html>
