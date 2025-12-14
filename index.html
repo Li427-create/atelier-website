@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atelier de la Scène | Immersive Fashion Narratives</title>
+    <style>
+        :root { --color-black: #000000; --color-white: #ffffff; --color-gold: #d4af37; --color-light-gray: #f5f5f5; --color-dark-gray: #333333; }
+        * { margin: 0; padding: 0; box-sizing: border-box; } body { font-family: 'Helvetica Neue', Arial, sans-serif; color: #333; line-height: 1.6; }
+        .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .main-header { position: fixed; top: 0; width: 100%; background: white; z-index: 1000; border-bottom: 1px solid #eee; padding: 15px 0; }
+        .main-header .container { display: flex; justify-content: space-between; align-items: center; } .logo img { height: 40px; }
+        .main-nav ul { display: flex; list-style: none; } .main-nav li { margin-left: 2.5rem; }
+        .main-nav a { color: #333; text-decoration: none; font-size: 0.9rem; letter-spacing: 1px; text-transform: uppercase; padding-bottom: 5px; }
+        .main-nav a:hover { color: #000; } .main-nav a.active { color: #000; border-bottom: 1px solid #d4af37; }
+        .hero { height: 100vh; min-height: 700px; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('assets/images/logo.jpg') center/cover no-repeat; color: white; display: flex; align-items: center; margin-top: 70px; text-align: center; }
+        .hero-title { font-size: 3.5rem; margin-bottom: 1rem; font-weight: 300; } .hero-title .highlight { color: #d4af37; }
+        .hero-subtitle { font-size: 1.2rem; max-width: 600px; margin: 0 auto 2.5rem; color: rgba(255,255,255,0.9); }
+        .btn { display: inline-block; padding: 12px 32px; border: 1px solid #000; background: #000; color: white; text-transform: uppercase; letter-spacing: 1px; text-decoration: none; }
+        .btn:hover { background: #333; border-color: #333; }
+        .section-preview { padding: 80px 0; } .section-title { text-align: center; font-size: 2.5rem; margin-bottom: 1rem; font-weight: 300; }
+        .preview-cards { display: flex; justify-content: center; flex-wrap: wrap; gap: 30px; margin-top: 3rem; }
+        .preview-card { flex: 1; min-width: 250px; max-width: 350px; padding: 40px 30px; text-align: center; border: 1px solid #eee; }
+        .card-icon { font-size: 2.5rem; margin-bottom: 1.5rem; color: #d4af37; } .card-link { color: #d4af37; margin-top: 1rem; display: inline-block; }
+        .bg-dark { background: #000; color: white; } .bg-dark .section-title { color: white; }
+        .case-preview { display: flex; align-items: center; gap: 60px; margin-top: 3rem; } .case-image, .case-content { flex: 1; }
+        .image-placeholder { background: #333; min-height: 300px; display: flex; align-items: center; justify-content: center; color: #d4af37; font-style: italic; }
+        .cta-section { padding: 80px 0; text-align: center; background: #f5f5f5; } .main-footer { background: #000; color: #999; padding: 60px 0 30px; text-align: center; }
+    </style>
+    <link rel="icon" type="image/x-icon" href="assets/images/logo.jpg">
+</head>
+<body>
+<!-- Navigation -->
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.jpg" alt="Atelier de la Scène">
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="case-studies.html">Case Studies</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">Crafting Definitive<br><span class="highlight">Fashion Moments</span></h1>
+            <p class="hero-subtitle">We are Atelier de la Scène, curating immersive narrative experiences for luxury fashion houses. We transform brand inspiration into tangible, breathtaking realities.</p>
+            <a href="case-studies.html" class="btn btn-primary">Explore Our Work</a>
+        </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section class="section-preview">
+        <div class="container">
+            <h2 class="section-title">Our Expertise</h2>
+            <p class="section-subtitle">End-to-end experience architecture from concept to execution</p>
+            <div class="preview-cards">
+                <article class="preview-card">
+                    <div class="card-icon">✨</div>
+                    <h3>Concept & Creation</h3>
+                    <p>Dive deep into the brand's core to extract and visualize a compelling narrative theme.</p>
+                    <a href="services.html#concept" class="card-link">Learn More →</a>
+                </article>
+                <article class="preview-card">
+                    <div class="card-icon">🎨</div>
+                    <h3>Design & Execution</h3>
+                    <p>Translate creativity into detailed spatial, sensory, and technical plans, delivered with precision.</p>
+                    <a href="services.html#design" class="card-link">Learn More →</a>
+                </article>
+                <article class="preview-card">
+                    <div class="card-icon">📢</div>
+                    <h3>Impact & Amplification</h3>
+                    <p>Curate elite guest journeys and orchestrate content to maximize the event's cultural resonance.</p>
+                    <a href="services.html#impact" class="card-link">Learn More →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study Preview -->
+    <section class="section-preview bg-dark">
+        <div class="container">
+            <h2 class="section-title light">Featured Case Study</h2>
+            <p class="section-subtitle light">Turning brand vision into reality</p>
+            <div class="case-preview">
+                <div class="case-image">
+                    <!-- 已替换为Schiaparelli Logo -->
+                    <img src="assets/images/Schiaparelli logo.jpg" alt="Schiaparelli Paris Logo" style="width:100%; max-height: 400px; object-fit: contain; background: #fff; padding: 20px;">
+                </div>
+                <div class="case-content">
+                    <h3>Schiaparelli: "The Surreal Temple" Haute Couture Show</h3>
+                    <p>We transformed a Parisian historical palace into an immersive theatrical experience, turning the brand's surrealist legacy into a living manifesto on body and illusion.</p>
+                    <a href="case-studies.html#schiaparelli" class="btn btn-outline">View Project Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Begin Your Next Definitive Moment?</h2>
+            <p>Let's collaborate to weave your brand story into an unforgettable narrative space.</p>
+            <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>© <span id="current-year">2024</span> Atelier de la Scène. All rights reserved.</p>
+            <p style="margin-top: 10px; font-size: 0.9em; color: #777;">A portfolio project for educational demonstration.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple script to update year
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
